@@ -1,0 +1,25 @@
+/*
+ * L'effroyable fossé entre paragraphes
+ * Il faut respecter aussi le gras, l'italique, la largeur des paragraphes…
+ */
+
+ em {
+     font-style: italic;
+ }
+
+strong {
+     font-weight: bold;
+ }
+
+#aToiDeJouer {
+    display: flex;
+    justify-content: space-between;
+}
+
+#aToiDeJouer div{
+    width: 50%;
+}
+
+#aToiDeJouer p {
+    margin: 20px 0;
+}

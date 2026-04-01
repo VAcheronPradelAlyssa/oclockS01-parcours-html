@@ -1,0 +1,42 @@
+/*
+ * Les timides ronds multicolores
+ * Par défaut, les ronds sont gris, mais au moment où la souris passe au dessus d'un rond, le rond doit changer de couleur
+ * Pour les codes couleurs, il faut aller les récupérer directement sur le logo de Google !
+ * En bonus, au survol de la souris, on grossit aussi le rond et il met 1 seconde pour atteindre la nouvelle "taille"
+ */
+
+.loading {
+  margin:  auto;
+  padding: 0.630rem;
+  display: flex;
+  justify-content: center;
+}
+
+.loading__circle {
+  width: 2rem;
+  height: 2rem;
+  background-color: lightgrey;
+  border-radius: 50%;
+  margin: 0 0.400rem;
+  transition: 1s;
+}
+
+.loading__circle:hover {
+  transform: scale(1.4);
+}
+
+.loading__circle--color-blue:hover {
+  background-color: #4285f4;
+}
+
+.loading__circle--color-red:hover {
+  background-color: #ea4335;
+}
+
+.loading__circle--color-yellow:hover {
+  background-color: #fbbc05;
+}
+
+.loading__circle--color-green:hover {
+  background-color: #34a853;
+}
